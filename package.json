@@ -1,0 +1,14 @@
+{
+  "name": "woodhaven-flooring",
+  "version": "1.0.0",
+  "description": "Woodhaven Flooring — hardwood flooring service company site with a luxury resort aesthetic",
+  "private": true,
+  "scripts": {
+    "dev": "live-server --port=3000 --entry-file=index.html",
+    "start": "live-server --port=3000 --entry-file=index.html",
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
